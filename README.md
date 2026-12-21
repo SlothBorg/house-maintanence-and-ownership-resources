@@ -70,6 +70,8 @@ Some amateur channels
 * [Harbor Freight](https://www.harborfreight.com/) - good for cheap tools that you only need for one job, not good for anything long term.
 * Around fathers day the big box stores tend to have decent sales on power tools, Ryobi, Ridgid, and Dewalt are all good brands, ranked in order of price and quality.
 
+* [HomeCostCalcPro](https://homecostcalcpro.com) - 24 free home cost calculators for drywall, paint, flooring, tile, concrete, roofing, HVAC, and kitchen and bathroom remodels
+
 ### Maintenance Checklists
 
 * [r/HomeImprovement](https://www.reddit.com/r/HomeImprovement/wiki/maintenance)
